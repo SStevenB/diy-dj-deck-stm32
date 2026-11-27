@@ -1,0 +1,80 @@
+Configuration	DJDeck_ADC_DAC_Passthrough
+STM32CubeMX 	6.17.0
+Date	05/15/2026
+MCU	STM32F303RETx
+
+
+
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN1 Single-ended	ADC1_IN1	PA0
+DAC1	OUT1 Configuration	DAC1_OUT1	PA4
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+TIM1	Internal Clock	TIM1_VS_ClockSourceINT	VP_TIM1_VS_ClockSourceINT
+TIM1	PWM Generation CH1	TIM1_CH1	PA8
+TIM1	PWM Generation CH2	TIM1_CH2	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+14	PA0	ADC1_IN1	
+16	PA2	USART2_TX	
+17	PA3	USART2_RX	
+20	PA4	DAC1_OUT1	
+41	PA8	TIM1_CH1	
+42	PA9	TIM1_CH2	
+43	PA10	GPIO_Input	
+55	PB3	GPIO_Input	
+56	PB4	GPIO_Input	
+57	PB5	GPIO_Input	
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN1 Single-ended	ADC1_IN1	PA0
+DAC1	OUT1 Configuration	DAC1_OUT1	PA4
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+TIM1	Internal Clock	TIM1_VS_ClockSourceINT	VP_TIM1_VS_ClockSourceINT
+TIM1	PWM Generation CH1	TIM1_CH1	PA8
+TIM1	PWM Generation CH2	TIM1_CH2	PA9
+USART2	Asynchronous	USART2_RX	PA3
+USART2	Asynchronous	USART2_TX	PA2
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+14	PA0	ADC1_IN1	
+16	PA2	USART2_TX	
+17	PA3	USART2_RX	
+20	PA4	DAC1_OUT1	
+41	PA8	TIM1_CH1	
+42	PA9	TIM1_CH2	
+43	PA10	GPIO_Input	
+55	PB3	GPIO_Input	
+56	PB4	GPIO_Input	
+57	PB5	GPIO_Input	
+
+
+
+SOFTWARE PROJECT
+
+Project Settings : 
+Project Name : DJDeck_ADC_DAC_Passthrough
+Project Folder : /Users/stevenscaria/Desktop/DJDeck_ADC_DAC_Passthrough
+Toolchain / IDE : STM32CubeIDE
+Firmware Package Name and Version : STM32Cube FW_F3 V1.11.6
+
+
+Code Generation Settings : 
+STM32Cube MCU packages and embedded software packs : Copy only the necessary library files
+Generate peripheral initialization as a pair of '.c/.h' files per peripheral : No
+Backup previously generated files when re-generating : No
+Delete previously generated files when not re-generated : Yes
+Set all free pins as analog (to optimize the power consumption) : No
+
+
+Toolchains Settings : 
+Compiler Optimizations : 
+
+
+
+
+

@@ -1,0 +1,7 @@
+.DS_Store
+firmware/Debug/
+firmware/Release/
+firmware/Drivers/
+*.bak
+*-backups/
+fp-info-cache
